@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:46 (file):
+  file INSTALL cannot find
+  "/home/observer/Desktop/codingprojects/robo_courier/src/robo_courier/config":
+  No such file or directory.
+
+[0m
