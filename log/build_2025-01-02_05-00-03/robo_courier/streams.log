@@ -1,0 +1,36 @@
+[0.006s] Invoking command in '/home/observer/Desktop/codingprojects/robo_courier/build/robo_courier': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/robo_courier -- -j12 -l12
+[0.034s] Invoked command in '/home/observer/Desktop/codingprojects/robo_courier/build/robo_courier' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/robo_courier -- -j12 -l12
+[0.042s] Invoking command in '/home/observer/Desktop/codingprojects/robo_courier/build/robo_courier': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/observer/Desktop/codingprojects/robo_courier/build/robo_courier
+[0.047s] -- Install configuration: ""
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/config
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/config/my_controllers.yaml
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/config/view_bot.rviz
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/config/gaz_ros2_ctl_use_sim.yaml
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/config/gazebo_params.yaml
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/description
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/description/robot.urdf.xacro
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/description/robot_core.xacro
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/description/ros2_control.xacro
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/description/gazebo_control.xacro
+[0.047s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/description/inertial_macros.xacro
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/launch
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/launch/rsp.launch.py
+[0.048s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/launch/launch_sim.launch.py
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/worlds
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/worlds/empty.world
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/ament_index/resource_index/package_run_dependencies/robo_courier
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/ament_index/resource_index/parent_prefix_path/robo_courier
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/environment/ament_prefix_path.sh
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/environment/ament_prefix_path.dsv
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/environment/path.sh
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/environment/path.dsv
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/local_setup.bash
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/local_setup.sh
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/local_setup.zsh
+[0.048s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/local_setup.dsv
+[0.048s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/package.dsv
+[0.049s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/ament_index/resource_index/packages/robo_courier
+[0.049s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/cmake/robo_courierConfig.cmake
+[0.049s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/cmake/robo_courierConfig-version.cmake
+[0.049s] -- Up-to-date: /home/observer/Desktop/codingprojects/robo_courier/install/robo_courier/share/robo_courier/package.xml
+[0.049s] Invoked command in '/home/observer/Desktop/codingprojects/robo_courier/build/robo_courier' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/observer/Desktop/codingprojects/robo_courier/build/robo_courier

@@ -1,0 +1,46 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 50
+    use_sim_time: true
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    ackermann_steering_controller:
+      type: ackermann_steering_controller/AckermannSteeringController
+      publish_rate: 50.0
+      
+      front_steering: ['left_wheel_hinge', 'right_wheel_hinge']
+      rear_wheels: ['left_rear_wheel_joint', 'right_rear_wheel_joint']
+      front_wheels: ['front_left_rotate', 'front_right_rotate']
+      
+      # Ackermann parameters
+      wheelbase: 0.49784  # Distance between front and rear axles
+      wheel_radius: 0.076  # Wheel radius
+      wheel_separation: 0.36322 # Distance between left and right wheels
+      
+      # Limits
+      max_steering_angle: 0.6  # Maximum steering angle in radians (approximately 34 degrees)
+      min_steering_angle: -0.6  # Minimum steering angle in radians
+      max_steering_speed: 2.0  # Maximum steering speed in rad/s
+      max_speed: 2.0  # Maximum forward/backward speed in m/s
+      
+      # PID tuning for steering
+      steering_pid:
+        p: 10.0
+        i: 0.0
+        d: 0.0
+        
+      # PID tuning for velocity
+      velocity_pid:
+        p: 0.5
+        i: 0.0
+        d: 0.0
+        
+      # Input and output mapping
+      pose_covariance_diagonal: [0.001, 0.001, 1000000.0, 1000000.0, 1000000.0, 1000.0]
+      twist_covariance_diagonal: [0.001, 0.001, 1000000.0, 1000000.0, 1000000.0, 1000.0]
+      
+      # Topics
+      cmd_vel_timeout: 0.5  # Timeout for cmd_vel messages
+      enable_odom_tf: true  # Publish odom->base_link tf

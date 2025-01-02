@@ -1,0 +1,4 @@
+Invoking command in '/home/observer/Desktop/codingprojects/robo_courier/build/robo_courier': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/robo_courier -- -j12 -l12
+Invoked command in '/home/observer/Desktop/codingprojects/robo_courier/build/robo_courier' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/robo_courier -- -j12 -l12
+Invoking command in '/home/observer/Desktop/codingprojects/robo_courier/build/robo_courier': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/observer/Desktop/codingprojects/robo_courier/build/robo_courier
+Invoked command in '/home/observer/Desktop/codingprojects/robo_courier/build/robo_courier' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/observer/Desktop/codingprojects/robo_courier/build/robo_courier
