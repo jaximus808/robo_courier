@@ -1,0 +1,10 @@
+[0.007s] Invoking command in '/home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped -- -j12 -l12
+[0.043s] [ 50%] [32mBuilding CXX object CMakeFiles/twist_to_twiststamped_node.dir/src/twist_to_twiststamped.cpp.o[0m
+[0.052s] [01m[K/home/observer/Desktop/codingprojects/robo_courier/src/twist_to_twiststamped/src/twist_to_twiststamped.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Ktwist_to_twiststamped.hpp: No such file or directory
+[0.052s]     1 | #include [01;31m[K"twist_to_twiststamped.hpp"[m[K
+[0.052s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.053s] compilation terminated.
+[0.053s] gmake[2]: *** [CMakeFiles/twist_to_twiststamped_node.dir/build.make:76: CMakeFiles/twist_to_twiststamped_node.dir/src/twist_to_twiststamped.cpp.o] Error 1
+[0.053s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/twist_to_twiststamped_node.dir/all] Error 2
+[0.053s] gmake: *** [Makefile:146: all] Error 2
+[0.061s] Invoked command in '/home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped -- -j12 -l12

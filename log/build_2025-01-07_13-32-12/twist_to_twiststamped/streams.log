@@ -1,0 +1,28 @@
+[0.007s] Invoking command in '/home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped -- -j12 -l12
+[0.045s] [ 50%] [32mBuilding CXX object CMakeFiles/twist_to_twiststamped_node.dir/src/twist_to_twiststamped.cpp.o[0m
+[4.395s] [100%] [32m[1mLinking CXX executable twist_to_twiststamped_node[0m
+[4.611s] [100%] Built target twist_to_twiststamped_node
+[4.619s] Invoked command in '/home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped -- -j12 -l12
+[4.620s] Invoking command in '/home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped
+[4.625s] -- Install configuration: ""
+[4.626s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/lib/twist_to_twiststamped/twist_to_twiststamped_node
+[4.627s] -- Set runtime path of "/home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/lib/twist_to_twiststamped/twist_to_twiststamped_node" to ""
+[4.627s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/include
+[4.627s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/include/twist_to_twiststamped
+[4.627s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/include/twist_to_twiststamped/twist_to_twiststamped.hpp
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/ament_index/resource_index/package_run_dependencies/twist_to_twiststamped
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/ament_index/resource_index/parent_prefix_path/twist_to_twiststamped
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/environment/ament_prefix_path.sh
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/environment/ament_prefix_path.dsv
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/environment/path.sh
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/environment/path.dsv
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/local_setup.bash
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/local_setup.sh
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/local_setup.zsh
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/local_setup.dsv
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/package.dsv
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/ament_index/resource_index/packages/twist_to_twiststamped
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/cmake/twist_to_twiststampedConfig.cmake
+[4.628s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/cmake/twist_to_twiststampedConfig-version.cmake
+[4.629s] -- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/package.xml
+[4.629s] Invoked command in '/home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped

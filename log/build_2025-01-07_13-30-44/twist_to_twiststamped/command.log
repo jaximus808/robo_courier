@@ -1,0 +1,2 @@
+Invoking command in '/home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped -- -j12 -l12
+Invoked command in '/home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/observer/Desktop/codingprojects/robo_courier/build/twist_to_twiststamped -- -j12 -l12

@@ -1,0 +1,24 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/twist_to_twiststamped_node.dir/src/twist_to_twiststamped.cpp.o[0m
+[100%] [32m[1mLinking CXX executable twist_to_twiststamped_node[0m
+[100%] Built target twist_to_twiststamped_node
+-- Install configuration: ""
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/lib/twist_to_twiststamped/twist_to_twiststamped_node
+-- Set runtime path of "/home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/lib/twist_to_twiststamped/twist_to_twiststamped_node" to ""
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/include
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/include/twist_to_twiststamped
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/include/twist_to_twiststamped/twist_to_twiststamped.hpp
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/ament_index/resource_index/package_run_dependencies/twist_to_twiststamped
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/ament_index/resource_index/parent_prefix_path/twist_to_twiststamped
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/environment/ament_prefix_path.sh
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/environment/ament_prefix_path.dsv
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/environment/path.sh
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/environment/path.dsv
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/local_setup.bash
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/local_setup.sh
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/local_setup.zsh
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/local_setup.dsv
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/package.dsv
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/ament_index/resource_index/packages/twist_to_twiststamped
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/cmake/twist_to_twiststampedConfig.cmake
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/cmake/twist_to_twiststampedConfig-version.cmake
+-- Installing: /home/observer/Desktop/codingprojects/robo_courier/install/twist_to_twiststamped/share/twist_to_twiststamped/package.xml
